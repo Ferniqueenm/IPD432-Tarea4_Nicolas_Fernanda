@@ -1,0 +1,7 @@
+build_hls/
+build_vivado/
+*.jou
+*.log
+.Xil/
+VectorA.txt
+VectorB.txt
